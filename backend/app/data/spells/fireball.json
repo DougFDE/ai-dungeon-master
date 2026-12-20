@@ -1,0 +1,33 @@
+{
+  "id": "fireball",
+  "name": "Fireball",
+  "rune_id": "fireball_rune_v1",
+  "difficulty": "balanced",
+  "flash_ms": 1400,
+  "time_limit_ms": 4500,
+  "scoring": {
+    "accuracy_weight": 0.5,
+    "completion_weight": 0.3,
+    "speed_weight": 0.2
+  },
+  "thresholds": {
+    "critical_fail_max": 15,
+    "fail_max": 39,
+    "normal_max": 74,
+    "strong_max": 90
+  },
+  "effect": {
+    "type": "damage",
+    "base_min": 18,
+    "base_max": 32,
+    "weak_multiplier": 0.65,
+    "strong_multiplier": 1.2,
+    "perfect_multiplier": 1.4,
+    "critical_fail_self_damage_min": 6,
+    "critical_fail_self_damage_max": 12
+  },
+  "ui": {
+    "prompt": "Memorize the Fireball rune, then draw it from memory.",
+    "canvas_size": 360
+  }
+}
